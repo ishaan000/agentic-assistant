@@ -11,7 +11,7 @@
   "dependencies": {
     "@11labs/react": "^0.1.4",
     "class-variance-authority": "^0.7.1",
-    "next": "15.3.8",
+    "next": "15.5.31",
     "radix-ui": "^1.4.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -24,8 +24,11 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.3.2",
+    "eslint-config-next": "15.5.31",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "^8.5.23"
   }
 }
